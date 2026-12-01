@@ -14,6 +14,7 @@ def run_tests(assignment, repo_path):
 
     # Run basic tests
     try:
+        print(f"Running basic tests on {repo_path}...")
         results["basic"] = run_basic_tests(repo_path)
 
     except Exception as error:
@@ -24,7 +25,8 @@ def run_tests(assignment, repo_path):
 
     # Run assignment tests
     try:
-
+        print(f"Running assignment tests for {assignment} on {repo_path}...")
+        #need for the file path
         module = importlib.import_module(
             f"assignments.{assignment}.test"
         )
