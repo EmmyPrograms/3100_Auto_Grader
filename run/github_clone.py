@@ -9,7 +9,7 @@ def clone_repo(github_url: str):
     repo_path = Path(temp_dir.name) / "submission"
 
     try:
-        result = subprocess.run(
+        subprocess.run(
             ["git", "clone", "--depth", "1", github_url, str(repo_path)],
             check=True,
             capture_output=True,
